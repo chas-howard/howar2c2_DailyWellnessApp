@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "howar2c2_DailyWellnessApp", "howar2c2_DailyWellnessApp\howar2c2_DailyWellnessApp.csproj", "{D3B3850C-FD7E-4045-A9AA-BE8FD1E7FC81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3B3850C-FD7E-4045-A9AA-BE8FD1E7FC81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3B3850C-FD7E-4045-A9AA-BE8FD1E7FC81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3B3850C-FD7E-4045-A9AA-BE8FD1E7FC81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3B3850C-FD7E-4045-A9AA-BE8FD1E7FC81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CCEBF0CB-74B7-49FC-B5C4-98D1CC3F9FED}
+	EndGlobalSection
+EndGlobal
